@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Автосервис Китайских Автомобилей | Chery, Geely, Haval</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- <link rel="icon" type="image/x-icon" href="images/favicon.ico"> -->
+</head>
+<body>
+    <!-- Шапка с навигацией -->
+    <header class="header">
+        <div class="container">
+            <div class="header-inner">
+                <a href="index.html" class="logo">
+                    <i class="fas fa-car"></i>
+                    <span>КитайАвтоСервис</span>
+                </a>
+                <nav class="nav">
+                    <ul class="nav-list">
+                        <li><a href="#home" class="active">Главная</a></li>
+                        <li><a href="#about">О нас</a></li>
+                        <li><a href="#services">Услуги</a></li>
+                        <li><a href="#advantages">Преимущества</a></li>
+                        <li><a href="#team">Команда</a></li>
+                        <li><a href="#contact">Контакты</a></li>
+                    </ul>
+                </nav>
+                <div class="header-actions">
+                    <a href="tel:+79991234567" class="phone">
+                        <i class="fas fa-phone"></i>
+                        <span>+7 (999) 123-45-67</span>
+                    </a>
+                    <button class="btn btn-primary" id="orderBtn">Записаться онлайн</button>
+                </div>
+                <button class="menu-toggle" id="menuToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Герой-секция -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">Специализированный сервис для китайских автомобилей</h1>
+                <p class="hero-subtitle">Chery, Geely, Haval, Exeed, Tank и другие. Диагностика, ремонт, обслуживание от экспертов.</p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary btn-large">Записаться на ремонт</a>
+                    <a href="#services" class="btn btn-secondary btn-large">Наши услуги</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="start.jpg" alt="Наш автосервис" loading="lazy">
+            </div>
+        </div>
+    </section>
+
+    <!-- О нас -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">О нашей автомастерской</h2>
+                <p class="section-subtitle">Мы — команда профессионалов, специализирующихся исключительно на китайском авторынке.</p>
+            </div>
+            <div class="about-grid">
+                <div class="about-card">
+                    <div class="about-icon">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                    <h3>Узкая специализация</h3>
+                    <p>Мы глубоко знаем особенности китайских автомобилей: электронику, двигатели, подвеску. Это позволяет нам выполнять ремонт быстрее и точнее, чем универсальные сервисы.</p>
+                </div>
+                <div class="about-card">
+                    <div class="about-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <h3>Экспертность</h3>
+                    <p>Постоянно обучаемся, следим за обновлениями моделей, используем оригинальные диагностические сканеры. Мы — ваш «доктор» для Chery, Geely, Haval.</p>
+                </div>
+                <div class="about-card">
+                    <div class="about-icon">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <h3>Честность и прозрачность</h3>
+                    <p>Никаких скрытых работ и навязанных услуг. Перед ремонтом предоставляем детальную смету, согласовываем каждую операцию, даём гарантию.</p>
+                </div>
+                <div class="about-card">
+                    <div class="about-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Ориентация на клиента</h3>
+                    <p>Строим долгосрочные отношения. После ремонта остаёмся на связи, напоминаем о ТО, предоставляем скидки постоянным клиентам.</p>
+                </div>
+            </div>
+            <div class="about-mission">
+                <h3>Наша миссия</h3>
+                <p>Мы строим современный сервис китайских автомобилей, где клиенты получают качественное, экспертное и честное обслуживание, а сотрудники развиваются, зарабатывают и гордятся своей работой.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Услуги -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Наши услуги</h2>
+                <p class="section-subtitle">Полный спектр услуг для вашего автомобиля</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-image">
+                        <img src="diagnostik.jpg" alt="Диагностика" loading="lazy">
+                    </div>
+                    <div class="service-content">
+                        <h3>Комплексная диагностика</h3>
+                        <p>Компьютерная диагностика всех систем, выявление скрытых неисправностей, проверка электроники.</p>
+                        <ul class="service-list">
+                            <li>Сканирование ошибок</li>
+                            <li>Проверка двигателя</li>
+                            <li>Диагностика подвески</li>
+                            <li>Тест АКБ и генератора</li>
+                        </ul>
+                        <a href="#contact" class="btn btn-outline">Записаться</a>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-image">
+                        <img src="akpp.jpg" alt="Ремонт двигателя и КПП" loading="lazy">
+                    </div>
+                    <div class="service-content">
+                        <h3>Ремонт двигателя и КПП</h3>
+                        <p>Капитальный и текущий ремонт двигателей, замена ГРМ, ремонт коробок передач (механика, автомат, робот).</p>
+                        <ul class="service-list">
+                            <li>Замена масла и фильтров</li>
+                            <li>Ремонт турбин</li>
+                            <li>Замена сцепления</li>
+                            <li>Настройка инжектора</li>
+                        </ul>
+                        <a href="#contact" class="btn btn-outline">Записаться</a>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-image">
+                        <img src="hodovaia.jpg" alt="Ремонт ходовой части" loading="lazy">
+                    </div>
+                    <div class="service-content">
+                        <h3>Ремонт ходовой части</h3>
+                        <p>Замена амортизаторов, сайлентблоков, шаровых опор, рулевых наконечников, регулировка развал-схождения.</p>
+                        <ul class="service-list">
+                            <li>Диагностика подвески</li>
+                            <li>Замена стоек</li>
+                            <li>Ремонт рулевой рейки</li>
+                            <li>Балансировка колёс</li>
+                        </ul>
+                        <a href="#contact" class="btn btn-outline">Записаться</a>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-image">
+                        <img src="electronika.jpg" alt="Автоэлектрика и электроника" loading="lazy">
+                    </div>
+                    <div class="service-content">
+                        <h3>Автоэлектрика и электроника</h3>
+                        <p>Ремонт бортовых компьютеров, датчиков, проводки, установка дополнительного оборудования, настройка мультимедиа.</p>
+                        <ul class="service-list">
+                            <li>Ремонт стартеров и генераторов</li>
+                            <li>Установка сигнализаций</li>
+                            <li>Диагностика CAN-шины</li>
+                            <li>Обновление прошивок</li>
+                        </ul>
+                        <a href="#contact" class="btn btn-outline">Записаться</a>
+                    </div>
+                </div>
+            </div>
+            <div class="services-extra">
+                <p>Также выполняем: <strong>шиномонтаж, детейлинг, покраску, замену стекол, установку ГБО, предпродажную подготовку.</strong></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Преимущества -->
+    <section class="advantages" id="advantages">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Почему выбирают нас</h2>
+                <p class="section-subtitle">Наши сильные стороны, которые делают сервис лучшим в городе</p>
+            </div>
+            <div class="advantages-grid">
+                <div class="advantage-card">
+                    <div class="advantage-number">01</div>
+                    <h3>Специализация на китайских авто</h3>
+                    <p>Мы не «всеядные». Знаем каждую модель Chery, Geely, Haval до мелочей. Это ускоряет диагностику и повышает качество ремонта.</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-number">02</div>
+                    <h3>Современное оборудование</h3>
+                    <p>Используем дилерские сканеры, оригинальные диагностические приборы, профессиональный инструмент.</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-number">03</div>
+                    <h3>Прозрачная цена</h3>
+                    <p>Фиксированная стоимость работ, детальная смета до начала ремонта, никаких доплат «по факту».</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-number">04</div>
+                    <h3>Гарантия до 12 месяцев</h3>
+                    <p>Даём официальную гарантию на все виды работ и установленные запчасти. Если что-то сломается — исправим бесплатно.</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-number">05</div>
+                    <h3>Удобное расположение</h3>
+                    <p>Наш сервис находится по адресу: <strong>Проспект Победы, 123</strong>. Рядом жилые районы, ТЦ, удобный подъезд.</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-number">06</div>
+                    <h3>Онлайн-запись и отслеживание</h3>
+                    <p>Запишитесь через сайт или Telegram-бота, получайте фотоотчёты о ремонте, смс-уведомления о готовности.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Команда -->
+    <section class="team" id="team">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Наша команда</h2>
+                <p class="section-subtitle">Профессионалы, которые доведут ваш автомобиль до идеального состояния</p>
+            </div>
+            <div class="team-grid">
+                <div class="team-card">
+                    <div class="team-photo">
+                        <img src="rostik.PNG" alt="Шаталов Ростислав" loading="lazy">
+                    </div>
+                    <div class="team-info">
+                        <h3>Шаталов Ростислав</h3>
+                        <p class="team-role">Управляющий и администратор</p>
+                        <p>Отвечает за общее управление сервисом, административные процессы и развитие бизнеса. Опыт 10 лет в авторемонте, эксперт по китайским автомобилям.</p>
+                        <div class="team-social">
+                            <a href="#"><i class="fab fa-vk"></i></a>
+                            <a href="#"><i class="fab fa-telegram"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="team-card">
+                    <div class="team-photo">
+                        <img src="ilsur.PNG" alt="Шарафутдинов Ильсур" loading="lazy">
+                    </div>
+                    <div class="team-info">
+                        <h3>Шарафутдинов Ильсур</h3>
+                        <p class="team-role">Управляющий и IT специалист</p>
+                        <p>Отвечает за IT-инфраструктуру, цифровизацию сервиса и диагностику электроники. Находит неисправности там, где другие опускают руки.</p>
+                        <div class="team-social">
+                            <a href="#"><i class="fab fa-vk"></i></a>
+                            <a href="#"><i class="fab fa-telegram"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="team-card">
+                    <div class="team-photo">
+                        <img src="karina.PNG" alt="Латыпова Карина" loading="lazy">
+                    </div>
+                    <div class="team-info">
+                        <h3>Латыпова Карина</h3>
+                        <p class="team-role">Управляющий и менеджер по клиентам</p>
+                        <p>Управляет клиентским сервисом, взаимоотношениями с клиентами и организацией записи. Сделает всё, чтобы ваш визит был комфортным.</p>
+                        <div class="team-social">
+                            <a href="#"><i class="fab fa-vk"></i></a>
+                            <a href="#"><i class="fab fa-telegram"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Дополнительные сотрудники -->
+                <div class="team-card">
+                    <div class="team-photo">
+                        <img src="sotrudnik2.PNG" alt="Мастер" loading="lazy">
+                    </div>
+                    <div class="team-info">
+                        <h3>Алексей Петров</h3>
+                        <p class="team-role">Мастер</p>
+                        <p>Опытный специалист по ремонту подвески и тормозных систем. Работает с китайскими авто более 5 лет.</p>
+                        <div class="team-social">
+                            <a href="#"><i class="fab fa-vk"></i></a>
+                            <a href="#"><i class="fab fa-telegram"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="team-card">
+                    <div class="team-photo">
+                        <img src="sortudnik1.PNG" alt="Мастер-помощник" loading="lazy">
+                    </div>
+                    <div class="team-info">
+                        <h3>Дмитрий Смирнов</h3>
+                        <p class="team-role">Мастер-помощник</p>
+                        <p>Универсальный помощник, способный выполнять задачи мастера самостоятельно. Отличные навыки диагностики.</p>
+                        <div class="team-social">
+                            <a href="#"><i class="fab fa-vk"></i></a>
+                            <a href="#"><i class="fab fa-telegram"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Контакты -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Контакты и запись</h2>
+                <p class="section-subtitle">Приезжайте к нам или оставьте заявку — мы перезвоним в течение 15 минут</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3>Наши контакты</h3>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <strong>Адрес:</strong>
+                            <p>г. Казань, Проспект Победы, 123 (вход со стороны двора)</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <strong>Телефон:</strong>
+                            <p>+7 (999) 123-45-67 (ежедневно с 9:00 до 21:00)</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <strong>Email:</strong>
+                            <p>info@kitayavtoservice.ru</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <strong>Режим работы:</strong>
+                            <p>Пн-Пт: 9:00–21:00<br>Сб-Вс: 10:00–18:00</p>
+                        </div>
+                    </div>
+                    <div class="contact-social">
+                        <a href="#" class="social-link"><i class="fab fa-vk"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-telegram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <h3>Онлайн-запись</h3>
+                    <form id="bookingForm">
+                        <div class="form-group">
+                            <label for="name">Ваше имя *</label>
+                            <input type="text" id="name" required placeholder="Иван Иванов">
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Телефон *</label>
+                            <input type="tel" id="phone" required placeholder="+7 (999) 123-45-67">
+                        </div>
+                        <div class="form-group">
+                            <label for="car">Марка и модель авто *</label>
+                            <input type="text" id="car" required placeholder="Chery Tiggo 7 Pro">
+                        </div>
+                        <div class="form-group">
+                            <label for="service">Услуга</label>
+                            <select id="service">
+                                <option value="">Выберите услугу</option>
+                                <option value="diagnostic">Диагностика</option>
+                                <option value="engine">Ремонт двигателя</option>
+                                <option value="suspension">Ремонт подвески</option>
+                                <option value="electric">Автоэлектрика</option>
+                                <option value="other">Другое</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Комментарий</label>
+                            <textarea id="message" rows="3" placeholder="Опишите проблему или пожелания"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Отправить заявку</button>
+                        <p class="form-note">Нажимая кнопку, вы соглашаетесь с <a href="#">политикой конфиденциальности</a>.</p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="index.html" class="logo">
+                        <i class="fas fa-car"></i>
+                        <span>КитайАвтоСервис</span>
+                    </a>
+                    <p>Специализированный сервис для китайских автомобилей. Качество, честность, экспертность.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Услуги</h4>
+                    <ul>
+                        <li><a href="#services">Диагностика</a></li>
+                        <li><a href="#services">Ремонт двигателя</a></li>
+                        <li><a href="#services">Ремонт подвески</a></li>
+                        <li><a href="#services">Автоэлектрика</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Компания</h4>
+                    <ul>
+                        <li><a href="#about">О нас</a></li>
+                        <li><a href="#advantages">Преимущества</a></li>
+                        <li><a href="#team">Команда</a></li>
+                        <li><a href="#contact">Контакты</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Подписка</h4>
+                    <p>Подпишитесь на рассылку, чтобы получать скидки и полезные советы по обслуживанию авто.</p>
+                    <form class="subscribe-form">
+                        <input type="email" placeholder="Ваш email">
+                        <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 КитайАвтоСервис. Все права защищены.</p>
+                <p>Разработано с <i class="fas fa-heart"></i> для владельцев китайских автомобилей.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Модальное окно записи -->
+    <div class="modal" id="orderModal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Быстрая запись</h2>
+            <p>Оставьте номер телефона, и мы перезвоним вам в течение 5 минут для уточнения деталей.</p>
+            <form id="quickForm">
+                <input type="tel" placeholder="+7 (999) 123-45-67" required>
+                <button type="submit" class="btn btn-primary">Жду звонка</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
